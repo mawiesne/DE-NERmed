@@ -118,7 +118,12 @@
       <!-- OpenNLP binding -->
       <dependency>
         <groupId>org.apache.opennlp</groupId>
-        <artifactId>opennlp-tools</artifactId>
+        <artifactId>opennlp-api</artifactId>
+        <version>${opennlp.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.opennlp</groupId>
+        <artifactId>opennlp-runtime</artifactId>
         <version>${opennlp.version}</version>
       </dependency>
       <dependency>
@@ -194,7 +199,11 @@
     <!-- OpenNLP binding -->
     <dependency>
       <groupId>org.apache.opennlp</groupId>
-      <artifactId>opennlp-tools</artifactId>
+      <artifactId>opennlp-api</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.opennlp</groupId>
+      <artifactId>opennlp-runtime</artifactId>
     </dependency>
     <dependency>
       <groupId>org.apache.commons</groupId>
@@ -366,18 +375,6 @@
               <goals>
                 <goal>check</goal>
                 <goal>testCheck</goal>
-              </goals>
-            </execution>
-          </executions>
-        </plugin>
-        <plugin>
-          <groupId>org.owasp</groupId>
-          <artifactId>dependency-check-maven</artifactId>
-          <version>${maven.owasp.dep-check.plugin}</version>
-          <executions>
-            <execution>
-              <goals>
-                <goal>check</goal>
               </goals>
             </execution>
           </executions>

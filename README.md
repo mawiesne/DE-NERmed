@@ -15,8 +15,8 @@ It is based on [Apache OpenNLP](https://github.com/apache/opennlp) and provides 
 - [Apache Maven](https://maven.apache.org) in version 3.6+
 
 ### Runtime
-- Java / [OpenJDK](https://adoptium.net/de/) in version 17+
-- [Apache OpenNLP](https://github.com/apache/opennlp) in version 2.3.0+ 
+- Java / [OpenJDK](https://adoptium.net/de/) in version 21+
+- [Apache OpenNLP](https://github.com/apache/opennlp) in version 3.0.0+ 
  
 #### Notes: 
 - OpenNLP releases < 2.1.0 can't reliably load the NER model files of this project! 
