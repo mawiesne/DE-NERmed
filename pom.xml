@@ -47,12 +47,12 @@
 
   <properties>
     <!-- Application settings -->
-    <copyright.year>2024</copyright.year>
+    <copyright.year>2026</copyright.year>
     <license.inceptionYear>2024</license.inceptionYear>
     <license.licenseName>apache_v2</license.licenseName>
 
-    <java.source>17</java.source>
-    <java.target>17</java.target>
+    <java.source>21</java.source>
+    <java.target>21</java.target>
 
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.build.resourceEncoding>UTF-8</project.build.resourceEncoding>
@@ -65,7 +65,7 @@
     <required.maven.version>[${minimum.maven.version},)</required.maven.version>
 
     <!-- Apache OpenNLP binding -->
-    <opennlp.version>2.5.12</opennlp.version>
+    <opennlp.version>3.0.0</opennlp.version>
 
     <!-- Apache commons stuff -->
     <commons.lang3.version>3.22.0</commons.lang3.version>
